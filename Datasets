@@ -1,0 +1,10 @@
+repository:
+  name: ecg-datasets
+  description: Professional ECG Dataset Repository
+
+datasets:
+  - MIT-BIH:
+      url: https://physionet.org/content/mitdb/
+  - PTB-XL:
+      url: https://physionet.org/content/ptb-xl/
+  
